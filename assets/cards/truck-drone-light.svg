@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" fill="none" role="img" aria-labelledby="title desc">
 <title id="title">Truck–Drone Delivery</title>
-<desc id="desc">Truck–Drone Delivery. PPO for coordinated logistics. Drones · 2026. Publication · Solomon benchmarks. PUBLISHED. PPO   /   Dynamic coordination.</desc>
+<desc id="desc">Truck–Drone Delivery. PPO for coordinated logistics. Drones · 2026. Co-first author (listed first) · Solomon benchmarks. PUBLISHED. PPO   /   Dynamic coordination.</desc>
 <defs>
   <linearGradient id="glow" x1="437" y1="54" x2="620" y2="221" gradientUnits="userSpaceOnUse">
     <stop stop-color="#2563EB" stop-opacity=".09"/><stop offset="1" stop-color="#2563EB" stop-opacity="0"/>
@@ -21,7 +21,7 @@
     <text x="32" y="91" font-size="29" font-weight="700" letter-spacing="-.7" fill="#19253B">Truck–Drone Delivery</text>
     <text x="32" y="123" font-size="17.5" fill="#61718B">PPO for coordinated logistics</text>
     <text x="32" y="193" font-size="38" font-weight="700" letter-spacing="-1.2" fill="#2563EB">Drones · 2026</text>
-    <text x="33" y="220" font-size="14.5" fill="#61718B">Publication · Solomon benchmarks</text>
+    <text x="33" y="220" font-size="14.5" fill="#61718B">Co-first author (listed first) · Solomon benchmarks</text>
     <path d="M32 244 H608" stroke="#E9EFF7"/>
     <circle cx="37" cy="271" r="3.5" fill="#2563EB"/>
     <text x="49" y="276" font-size="13" font-weight="500" fill="#61718B">PPO   /   Dynamic coordination</text>

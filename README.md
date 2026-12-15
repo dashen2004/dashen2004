@@ -27,19 +27,19 @@
 <p align="center">
   <a href="https://www.cmu.edu/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/education/cmu-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/education/cmu-light.svg" />
-      <img width="100%" src="./assets/education/cmu-light.svg" alt="Carnegie Mellon University — Master of Information Technology Strategy; Expected Jan. 2029; official red university logo" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/education/cmu-dark.svg?v=969e4d1" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/education/cmu-light.svg?v=896b5d6" />
+      <img width="100%" src="./assets/education/cmu-light.svg?v=896b5d6" alt="Carnegie Mellon University — Master of Information Technology Strategy; Expected Aug. 2028; official red university logo" />
     </picture>
   </a>
 </p>
 
 <p align="center">
-  <a href="https://www.nottingham.ac.uk/">
+  <a href="https://www.nottingham.edu.cn/en/index.aspx">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/education/nottingham-dark.svg?v=82de7fe" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/education/nottingham-light.svg?v=82de7fe" />
-      <img width="100%" src="./assets/education/nottingham-light.svg?v=82de7fe" alt="University of Nottingham, UK — BSc (Hons) in Computer Science; Jul. 2026; GPA 3.83/4.0" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/education/nottingham-dark.svg?v=31c90dc" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/education/nottingham-light.svg?v=948a7c9" />
+      <img width="100%" src="./assets/education/nottingham-light.svg?v=948a7c9" alt="University of Nottingham (Ningbo Campus), Ningbo, China — BSc (Hons) in Computer Science; Jul. 2026; GPA 3.83/4.0 (WES evaluation)" />
     </picture>
   </a>
 </p>
@@ -49,25 +49,25 @@
 <p align="center">Four projects across planning, perception, and intelligent systems. Open a card to explore the code.</p>
 
 <p align="center">
-  <a href="https://github.com/daidaibunny/llm-bdi-pipeline">
+  <a href="https://github.com/daidaibunny/gp2pl">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/gp2pl-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/cards/gp2pl-light.svg" />
-      <img width="400" src="./assets/cards/gp2pl-light.svg" alt="GP2PL — 98.7% held-out achievement validity across 16 domains; submitted to AAMAS 2027" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/gp2pl-dark.svg?v=9ce8f51" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/cards/gp2pl-light.svg?v=5357ee2" />
+      <img width="400" src="./assets/cards/gp2pl-light.svg?v=5357ee2" alt="GP2PL — 98.7% mean correctness on achievement goals across 16 domains; under review at AAMAS 2027" />
     </picture>
   </a>
   <a href="https://github.com/dashen2004/Reinforcement-Learing-Baesd-HybridTruck-Drone-Delivery-Optimization">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/truck-drone-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/cards/truck-drone-light.svg" />
-      <img width="400" src="./assets/cards/truck-drone-light.svg" alt="Truck–Drone Delivery — PPO coordination, published in Drones (2026)" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/truck-drone-dark.svg?v=704c7e4" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/cards/truck-drone-light.svg?v=6f0c879" />
+      <img width="400" src="./assets/cards/truck-drone-light.svg?v=6f0c879" alt="Truck–Drone Delivery — PPO coordination, published in Drones (2026), co-first author (listed first)" />
     </picture>
   </a>
   <a href="https://github.com/dashen2004/Edge-Enhanced-Dual-Stream-Transformer-for-Small-Polyp-Segmentation">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/polyp-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/cards/polyp-light.svg" />
-      <img width="400" src="./assets/cards/polyp-light.svg" alt="Small Polyp Segmentation — 0.92 mDice on Kvasir-SEG; ongoing" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/polyp-dark.svg?v=6cfe377" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/cards/polyp-light.svg?v=3ee184f" />
+      <img width="400" src="./assets/cards/polyp-light.svg?v=3ee184f" alt="Small Polyp Segmentation — 0.92 mDice on Kvasir-SEG in an earlier experiment" />
     </picture>
   </a>
   <a href="https://github.com/dashen2004/Logify">
@@ -123,7 +123,7 @@
 
 ## Technical Toolkit
 
-<p>Tools I build with, and technologies I explore.</p>
+<p>I use PyTorch and CUDA on Linux to train image segmentation models.</p>
 <div align="center">
   
 <!-- gif -->

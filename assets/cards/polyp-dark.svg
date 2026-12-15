@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" fill="none" role="img" aria-labelledby="title desc">
 <title id="title">Polyp Segmentation</title>
-<desc id="desc">Polyp Segmentation. Swin Transformer + edge fusion. 0.92 mDice. On Kvasir-SEG · ongoing research. ONGOING. Swin   /   Laplacian edges   /   Cross-attention.</desc>
+<desc id="desc">Polyp Segmentation. Swin Transformer + edge fusion. 0.92 mDice. Kvasir-SEG · earlier experiment. ONGOING. Swin   /   Laplacian edges   /   Cross-attention.</desc>
 <defs>
   <linearGradient id="glow" x1="437" y1="54" x2="620" y2="221" gradientUnits="userSpaceOnUse">
     <stop stop-color="#51CDD2" stop-opacity=".09"/><stop offset="1" stop-color="#51CDD2" stop-opacity="0"/>
@@ -21,7 +21,7 @@
     <text x="32" y="91" font-size="29" font-weight="700" letter-spacing="-.7" fill="#EEF3FC">Polyp Segmentation</text>
     <text x="32" y="123" font-size="17.5" fill="#A2B2CA">Swin Transformer + edge fusion</text>
     <text x="32" y="193" font-size="38" font-weight="700" letter-spacing="-1.2" fill="#51CDD2">0.92 mDice</text>
-    <text x="33" y="220" font-size="14.5" fill="#A2B2CA">On Kvasir-SEG · ongoing research</text>
+    <text x="33" y="220" font-size="14.5" fill="#A2B2CA">Kvasir-SEG · earlier experiment</text>
     <path d="M32 244 H608" stroke="#23334D"/>
     <circle cx="37" cy="271" r="3.5" fill="#51CDD2"/>
     <text x="49" y="276" font-size="13" font-weight="500" fill="#A2B2CA">Swin   /   Laplacian edges   /   Cross-attention</text>
